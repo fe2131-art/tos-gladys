@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Gladys Assistant TOS 7 Docker application.
+# File name MUST be: gladys.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant 是一款为 TerraMaster NAS 打造的开源、注重隐私的智能家居自动化平台：在 Web 界面中使用仪表板、场景和内置集成。基于 Gladys 官方 Docker 镜像打包（Apache License 2.0）。未预创建任何账户，也没有默认密码：请尽快完成注册向导，并在此端口被他人访问之前完成。没有主机网络，因此没有 gladysassistant.local 名称，mDNS/UPnP 发现可能找不到设备（在支持时请手动输入地址）。没有 Docker 套接字，因此 Docker 托管的集成（MQTT 代理、Zigbee2MQTT、Node-RED、Z-Wave JS UI、外部集成容器）和应用内自升级不可用。没有 USB/蓝牙硬件访问（串行适配器、BLE 配对/传感器），也不能重启/关闭主机。Gladys Plus 是可选的独立付费服务，未包含在本包中，也不是必需的。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。"
+
+[zh-hk]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant 是一款為 TerraMaster NAS 打造的開源、注重私隱的智能家居自動化平台：在 Web 介面中使用儀表板、場景和內置整合。基於 Gladys 官方 Docker 映像打包（Apache License 2.0）。未預先建立任何帳戶，也沒有預設密碼：請盡快完成註冊精靈，並在此連接埠被他人存取之前完成。沒有主機網絡，因此沒有 gladysassistant.local 名稱，mDNS/UPnP 探索可能找不到裝置（在支援時請手動輸入位址）。沒有 Docker 套接字，因此 Docker 託管的整合（MQTT 代理、Zigbee2MQTT、Node-RED、Z-Wave JS UI、外部整合容器）和應用程式內自升級不可用。沒有 USB/藍牙硬件存取（串行適配器、BLE 配對/感測器），也不能重新啟動/關閉主機。Gladys Plus 是可選的獨立付費服務，未包含在本包中，也不是必需的。資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。"
+
+[en-us]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant is an open-source, privacy-first home automation platform for your TerraMaster NAS: dashboard, scenes and built-in integrations in the web interface. Packaged from the official Gladys Docker image (Apache License 2.0). No account is pre-created and there is no default password: complete the signup wizard promptly, before others can reach the port. Without host networking there is no gladysassistant.local name and mDNS/UPnP discovery may not find devices (enter addresses manually where supported). Without the Docker socket, Docker-managed integrations (MQTT broker, Zigbee2MQTT, Node-RED, Z-Wave JS UI, external integration containers) and in-app self-upgrade are unavailable. No USB/Bluetooth hardware access (serial dongles, BLE pairing/sensors) and no host reboot/shutdown. Gladys Plus is an optional separate paid service, not included and not required. Data is stored in the TOS data folder; back it up with the rest of your NAS data."
+
+[ko-kr]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant는 TerraMaster NAS를 위한 오픈소스, 개인정보 보호 중심의 스마트홈 자동화 플랫폼입니다. 웹 인터페이스에서 대시보드, 장면, 내장 통합을 사용하세요. 공식 Gladys Docker 이미지(Apache License 2.0)를 기반으로 패키징되었습니다. 미리 생성된 계정은 없으며 기본 비밀번호도 없습니다. 다른 사람이 포트에 접근하기 전에 가입 마법사를 신속히 완료하세요. 호스트 네트워킹이 없어 gladysassistant.local 이름이 없고 mDNS/UPnP 검색으로 기기를 찾지 못할 수 있습니다(지원되는 경우 주소를 수동으로 입력하세요). Docker 소켓이 없어 Docker 관리 통합(MQTT 브로커, Zigbee2MQTT, Node-RED, Z-Wave JS UI, 외부 통합 컨테이너)과 앱 내 자체 업그레이드를 사용할 수 없습니다. USB/블루투스 하드웨어 접근(시리얼 동글, BLE 페어링/센서)과 호스트 재부팅/종료도 불가능합니다. Gladys Plus는 선택적인 별도 유료 서비스로, 포함되어 있지 않으며 필수가 아닙니다. 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요."
+
+[ja-jp]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant は TerraMaster NAS 向けのオープンソースでプライバシー重視のホームオートメーションプラットフォームです。Web 画面でダッシュボード、シーン、組み込み統合を利用できます。公式 Gladys Docker イメージ（Apache License 2.0）を基にパッケージ化しました。アカウントは事前に作成されておらず、デフォルトパスワードもありません。他の人がポートに到達する前に、サインアップウィザードを速やかに完了してください。ホストネットワークがないため gladysassistant.local 名は使えず、mDNS/UPnP ディスカバリーでデバイスが見つからない場合があります（対応する統合ではアドレスを手動入力してください）。Docker ソケットがないため、Docker 管理の統合（MQTT ブローカー、Zigbee2MQTT、Node-RED、Z-Wave JS UI、外部統合コンテナ）とアプリ内自己アップグレードは利用できません。USB/Bluetooth ハードウェア（シリアルドングル、BLE ペアリング／センサー）へのアクセスやホストの再起動／シャットダウンもできません。Gladys Plus は任意の別途有料サービスで、本パッケージには含まれず必須でもありません。データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。"
+
+[de-de]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant ist eine quelloffene, datenschutzorientierte Plattform für Heimautomatisierung für Ihr TerraMaster NAS: Dashboard, Szenen und eingebaute Integrationen in der Weboberfläche. Paketiert aus dem offiziellen Gladys-Docker-Image (Apache License 2.0). Es ist kein Konto vorkonfiguriert und es gibt kein Standardpasswort: Schließen Sie den Registrierungsassistenten zügig ab, bevor andere den Port erreichen können. Ohne Host-Netzwerk gibt es keinen gladysassistant.local-Namen und die mDNS/UPnP-Erkennung findet Geräte möglicherweise nicht (geben Sie Adressen manuell ein, wo unterstützt). Ohne Docker-Socket sind Docker-verwaltete Integrationen (MQTT-Broker, Zigbee2MQTT, Node-RED, Z-Wave JS UI, externe Integrations-Container) und das Selbst-Upgrade in der App nicht verfügbar. Kein USB-/Bluetooth-Hardwarezugriff (serielle Dongles, BLE-Kopplung/Sensoren) und kein Neustart/Herunterfahren des Hosts. Gladys Plus ist ein optionaler separater kostenpflichtiger Dienst, nicht enthalten und nicht erforderlich. Daten liegen im TOS-Datenordner; sichern Sie ihn mit den übrigen NAS-Daten."
+
+[fr-fr]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant est une plateforme domotique open source axée sur la vie privée pour votre NAS TerraMaster : tableau de bord, scènes et intégrations intégrées dans l'interface web. Empaqueté à partir de l'image Docker officielle de Gladys (Apache License 2.0). Aucun compte n'est pré-créé et il n'y a pas de mot de passe par défaut : terminez rapidement l'assistant d'inscription, avant que d'autres puissent atteindre le port. Sans réseau de l'hôte, il n'y a pas de nom gladysassistant.local et la découverte mDNS/UPnP peut ne pas trouver les appareils (saisissez les adresses manuellement lorsque c'est pris en charge). Sans le socket Docker, les intégrations gérées par Docker (broker MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, conteneurs d'intégration externes) et la mise à niveau automatique dans l'application sont indisponibles. Aucun accès au matériel USB/Bluetooth (dongles série, appairage/capteurs BLE) et aucun redémarrage/arrêt de l'hôte. Gladys Plus est un service payant séparé et optionnel, non inclus et non requis. Les données sont stockées dans le dossier de données TOS ; sauvegardez-le avec le reste de vos données NAS."
+
+[it-it]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant è una piattaforma di domotica open source attenta alla privacy per il tuo NAS TerraMaster: dashboard, scene e integrazioni integrate nell'interfaccia web. Pacchettizzato dall'immagine Docker ufficiale di Gladys (Apache License 2.0). Nessun account è pre-creato e non esiste una password predefinita: completa rapidamente la procedura guidata di registrazione, prima che altri possano raggiungere la porta. Senza rete host non c'è il nome gladysassistant.local e la scoperta mDNS/UPnP potrebbe non trovare i dispositivi (inserisci gli indirizzi manualmente dove supportato). Senza il socket Docker, le integrazioni gestite da Docker (broker MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, contenitori di integrazione esterni) e l'auto-aggiornamento nell'app non sono disponibili. Nessun accesso hardware USB/Bluetooth (dongle seriali, accoppiamento/sensori BLE) e nessun riavvio/spegnimento dell'host. Gladys Plus è un servizio a pagamento separato e facoltativo, non incluso e non richiesto. I dati sono salvati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS."
+
+[es-es]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant es una plataforma de domótica de código abierto centrada en la privacidad para tu NAS TerraMaster: panel, escenas e integraciones integradas en la interfaz web. Empaquetado desde la imagen Docker oficial de Gladys (Apache License 2.0). No hay ninguna cuenta precreada ni contraseña predeterminada: completa rápidamente el asistente de registro, antes de que otros puedan acceder al puerto. Sin red del host no hay nombre gladysassistant.local y el descubrimiento mDNS/UPnP puede no encontrar dispositivos (introduce las direcciones manualmente donde sea compatible). Sin el socket de Docker, las integraciones gestionadas por Docker (broker MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, contenedores de integración externos) y la autoactualización en la aplicación no están disponibles. Sin acceso a hardware USB/Bluetooth (adaptadores serie, emparejamiento/sensores BLE) ni reinicio/apagado del host. Gladys Plus es un servicio de pago separado y opcional, no incluido ni necesario. Los datos se guardan en la carpeta de datos de TOS; haz copia de seguridad junto con el resto de datos del NAS."
+
+[hu-hu]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "A Gladys Assistant egy nyílt forráskódú, adatvédelemre összpontosító otthonautomatizálási platform a TerraMaster NAS-ához: irányítópult, jelenetek és beépített integrációk a webes felületen. A hivatalos Gladys Docker-képből csomagolva (Apache License 2.0). Nincs előre létrehozott fiók és nincs alapértelmezett jelszó: gyorsan fejezze be a regisztrációs varázslót, mielőtt mások elérhetnék a portot. Gazdahálózat nélkül nincs gladysassistant.local név, és az mDNS/UPnP-felderítés esetleg nem találja meg az eszközöket (ahol támogatott, adja meg kézzel a címeket). Docker-socket nélkül a Docker által kezelt integrációk (MQTT-broker, Zigbee2MQTT, Node-RED, Z-Wave JS UI, külső integrációs konténerek) és az alkalmazáson belüli önfrissítés nem érhetők el. Nincs USB/Bluetooth hardverhozzáférés (soros dongle-ok, BLE-párosítás/érzékelők), és nincs gazdagép-újraindítás/leállítás. A Gladys Plus opcionális, külön fizetős szolgáltatás, nem része a csomagnak és nem szükséges. Az adatok a TOS adatkönyvtárban tárolódnak; mentse őket a NAS többi adatával együtt."
+
+[pl-pl]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant to otwarta platforma automatyki domowej dbająca o prywatność dla Twojego NAS TerraMaster: pulpit, sceny i wbudowane integracje w interfejsie webowym. Spakowane z oficjalnego obrazu Docker Gladys (Apache License 2.0). Żadne konto nie jest wstępnie utworzone i nie ma domyślnego hasła: szybko ukończ kreatora rejestracji, zanim inni uzyskają dostęp do portu. Bez sieci hosta nie ma nazwy gladysassistant.local, a wykrywanie mDNS/UPnP może nie znaleźć urządzeń (gdzie to obsługiwane, wprowadź adresy ręcznie). Bez gniazda Docker integracje zarządzane przez Docker (broker MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, zewnętrzne kontenery integracji) i samodzielna aktualizacja w aplikacji są niedostępne. Brak dostępu do sprzętu USB/Bluetooth (klucze szeregowe, parowanie/czujniki BLE) oraz restartu/wyłączania hosta. Gladys Plus to opcjonalna, odrębna płatna usługa, niedołączona i niewymagana. Dane są przechowywane w folderze danych TOS; twórz jego kopie zapasowe wraz z resztą danych NAS."
+
+[tr-tr]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant, TerraMaster NAS'ınız için açık kaynaklı, gizlilik odaklı bir ev otomasyonu platformudur: web arayüzünde pano, sahneler ve yerleşik entegrasyonlar. Resmi Gladys Docker imajından paketlenmiştir (Apache License 2.0). Önceden oluşturulmuş hesap yoktur ve varsayılan parola da yoktur: başkaları porta ulaşmadan önce kayıt sihirbazını hızla tamamlayın. Ana bilgisayar ağı olmadan gladysassistant.local adı yoktur ve mDNS/UPnP keşfi cihazları bulamayabilir (destekleniyorsa adresleri elle girin). Docker soketi olmadan Docker tarafından yönetilen entegrasyonlar (MQTT aracısı, Zigbee2MQTT, Node-RED, Z-Wave JS UI, harici entegrasyon kapsayıcıları) ve uygulama içi kendi kendine yükseltme kullanılamaz. USB/Bluetooth donanım erişimi (seri dongle'lar, BLE eşleştirme/sensörler) ve ana bilgisayar yeniden başlatma/kapatma yoktur. Gladys Plus isteğe bağlı ayrı bir ücretli hizmettir, dahil değildir ve gerekli değildir. Veriler TOS veri klasöründe saklanır; NAS verilerinizin geri kalanıyla birlikte yedekleyin."
+
+[ru-ru]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant — это платформа домашней автоматизации с открытым исходным кодом, ориентированная на конфиденциальность, для вашего NAS TerraMaster: панель, сцены и встроенные интеграции в веб-интерфейсе. Собрано из официального образа Docker Gladys (Apache License 2.0). Учётная запись заранее не создана, пароля по умолчанию нет: быстро завершите мастер регистрации, прежде чем другие смогут получить доступ к порту. Без сети хоста нет имени gladysassistant.local, а обнаружение mDNS/UPnP может не найти устройства (где поддерживается, вводите адреса вручную). Без сокета Docker интеграции, управляемые Docker (брокер MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, внешние контейнеры интеграций), и самообновление в приложении недоступны. Нет доступа к оборудованию USB/Bluetooth (последовательные адаптеры, сопряжение/датчики BLE) и перезагрузки/выключения хоста. Gladys Plus — необязательная отдельная платная служба, не включена и не требуется. Данные хранятся в папке данных TOS; резервируйте её вместе с остальными данными NAS."
+
+[pt-pt]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "O Gladys Assistant é uma plataforma de automação doméstica de código aberto centrada na privacidade para o seu NAS TerraMaster: painel, cenas e integrações incorporadas na interface web. Empacotado a partir da imagem Docker oficial do Gladys (Apache License 2.0). Nenhuma conta é pré-criada e não existe palavra-passe predefinida: conclua rapidamente o assistente de registo, antes que outros possam aceder à porta. Sem rede do anfitrião não há nome gladysassistant.local e a descoberta mDNS/UPnP pode não encontrar dispositivos (introduza os endereços manualmente onde suportado). Sem o socket Docker, as integrações geridas pelo Docker (broker MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, contentores de integração externos) e a autoatualização na aplicação estão indisponíveis. Sem acesso a hardware USB/Bluetooth (adaptadores série, emparelhamento/sensores BLE) e sem reinício/desligamento do anfitrião. O Gladys Plus é um serviço pago separado e opcional, não incluído nem necessário. Os dados são guardados na pasta de dados TOS; faça cópia de segurança juntamente com o resto dos dados do NAS."
+
+[cs-cz]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant je open-source platforma domácí automatizace zaměřená na soukromí pro váš NAS TerraMaster: řídicí panel, scény a vestavěné integrace ve webovém rozhraní. Zabaleno z oficiálního Docker obrazu Gladys (Apache License 2.0). Žádný účet není předem vytvořen a neexistuje výchozí heslo: rychle dokončete průvodce registrací, než se k portu dostanou ostatní. Bez sítě hostitele není k dispozici název gladysassistant.local a zjišťování mDNS/UPnP nemusí zařízení najít (kde je to podporováno, zadejte adresy ručně). Bez socketu Docker nejsou dostupné integrace spravované Dockerem (broker MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, externí integrační kontejnery) ani samoaktualizace v aplikaci. Žádný přístup k hardwaru USB/Bluetooth (sériové dongly, párování/senzory BLE) a žádný restart/vypnutí hostitele. Gladys Plus je volitelná samostatná placená služba, není zahrnuta a není vyžadována. Data jsou uložena ve složce dat TOS; zálohujte ji spolu se zbytkem dat NAS."
+
+[da-dk]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant er en open source-platform til hjemmeautomation med fokus på privatliv til din TerraMaster NAS: dashboard, scener og indbyggede integrationer i webgrænsefladen. Pakket fra det officielle Gladys Docker-image (Apache License 2.0). Ingen konto er oprettet på forhånd, og der er ingen standardadgangskode: Gennemfør tilmeldingsguiden hurtigt, før andre kan nå porten. Uden værtsnetværk er der intet gladysassistant.local-navn, og mDNS/UPnP-opdagelse finder muligvis ikke enheder (indtast adresser manuelt, hvor det understøttes). Uden Docker-socket er Docker-administrerede integrationer (MQTT-broker, Zigbee2MQTT, Node-RED, Z-Wave JS UI, eksterne integrationscontainere) og selvopgradering i appen ikke tilgængelige. Ingen USB/Bluetooth-hardwareadgang (serielle dongler, BLE-parring/sensorer) og ingen genstart/nedlukning af værten. Gladys Plus er en valgfri separat betalt tjeneste, ikke inkluderet og ikke påkrævet. Data gemmes i TOS-data-mappen; sikkerhedskopier den sammen med resten af dine NAS-data."
+
+[nl-nl]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant is een open-source platform voor huisautomatisering met focus op privacy voor uw TerraMaster NAS: dashboard, scènes en ingebouwde integraties in de webinterface. Verpakt vanuit de officiële Gladys Docker-image (Apache License 2.0). Er is geen account vooraf aangemaakt en er is geen standaardwachtwoord: voltooi de registratiewizard snel, voordat anderen de poort kunnen bereiken. Zonder hostnetwerk is er geen gladysassistant.local-naam en vindt mDNS/UPnP-ontdekking apparaten mogelijk niet (voer adressen handmatig in waar ondersteund). Zonder de Docker-socket zijn door Docker beheerde integraties (MQTT-broker, Zigbee2MQTT, Node-RED, Z-Wave JS UI, externe integratiecontainers) en zelfupgrade in de app niet beschikbaar. Geen USB/Bluetooth-hardwaretoegang (seriële dongles, BLE-koppeling/sensoren) en geen herstart/afsluiten van de host. Gladys Plus is een optionele aparte betaalde dienst, niet inbegrepen en niet vereist. Gegevens worden opgeslagen in de TOS-gegevensmap; maak er een back-up van samen met de rest van uw NAS-gegevens."
+
+[nb-no]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant er en åpen kildekode-plattform for hjemmeautomasjon med fokus på personvern for din TerraMaster NAS: dashbord, scener og innebygde integrasjoner i webgrensesnittet. Pakket fra det offisielle Gladys Docker-bildet (Apache License 2.0). Ingen konto er opprettet på forhånd, og det finnes ikke noe standardpassord: fullfør registreringsveiviseren raskt, før andre kan nå porten. Uten vertsnettverk finnes det ikke noe gladysassistant.local-navn, og mDNS/UPnP-oppdagelse finner kanskje ikke enheter (skriv inn adresser manuelt der det støttes). Uten Docker-socket er Docker-administrerte integrasjoner (MQTT-megler, Zigbee2MQTT, Node-RED, Z-Wave JS UI, eksterne integrasjonscontainere) og selvoppgradering i appen utilgjengelige. Ingen USB/Bluetooth-maskinvaretilgang (serielle dongler, BLE-paring/sensorer) og ingen omstart/avstenging av verten. Gladys Plus er en valgfri separat betalt tjeneste, ikke inkludert og ikke påkrevd. Data lagres i TOS-datamappen; ta sikkerhetskopi av den sammen med resten av NAS-dataene dine."
+
+[sv-se]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant är en öppen källkod-plattform för hemautomation med fokus på integritet för din TerraMaster NAS: instrumentpanel, scener och inbyggda integrationer i webbgränssnittet. Paketerat från den officiella Gladys Docker-avbildningen (Apache License 2.0). Inget konto är förskapat och det finns inget standardlösenord: slutför registreringsguiden snabbt, innan andra kan nå porten. Utan värdnätverk finns inget gladysassistant.local-namn och mDNS/UPnP-upptäckt kanske inte hittar enheter (ange adresser manuellt där det stöds). Utan Docker-socket är Docker-hanterade integrationer (MQTT-mäklare, Zigbee2MQTT, Node-RED, Z-Wave JS UI, externa integrationscontainrar) och självuppgradering i appen otillgängliga. Ingen USB/Bluetooth-maskinvaruåtkomst (seriella donglar, BLE-parning/sensorer) och ingen omstart/avstängning av värden. Gladys Plus är en valfri separat betaltjänst, ingår inte och krävs inte. Data lagras i TOS-datamappen; säkerhetskopiera den tillsammans med resten av dina NAS-data."
+
+[el-gr]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Το Gladys Assistant είναι μια πλατφόρμα αυτοματισμού σπιτιού ανοιχτού κώδικα με έμφαση στην ιδιωτικότητα για το TerraMaster NAS σας: πίνακας ελέγχου, σκηνές και ενσωματωμένες ενσωματώσεις στη διεπαφή ιστού. Συσκευασμένο από την επίσημη εικόνα Docker του Gladys (Apache License 2.0). Δεν υπάρχει προδημιουργημένος λογαριασμός και δεν υπάρχει προεπιλεγμένος κωδικός πρόσβασης: ολοκληρώστε γρήγορα τον οδηγό εγγραφής, πριν άλλοι φτάσουν στη θύρα. Χωρίς δίκτυο κεντρικού υπολογιστή δεν υπάρχει όνομα gladysassistant.local και η ανακάλυψη mDNS/UPnP μπορεί να μην βρει συσκευές (εισαγάγετε διευθύνσεις χειροκίνητα όπου υποστηρίζεται). Χωρίς την υποδοχή Docker, οι ενσωματώσεις που διαχειρίζεται το Docker (μεσίτης MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, εξωτερικά κοντέινερ ενσωμάτωσης) και η αυτο-αναβάθμιση στην εφαρμογή δεν είναι διαθέσιμες. Χωρίς πρόσβαση σε υλικό USB/Bluetooth (σειριακά dongle, σύζευξη/αισθητήρες BLE) και χωρίς επανεκκίνηση/τερματισμό του κεντρικού υπολογιστή. Το Gladys Plus είναι μια προαιρετική ξεχωριστή επί πληρωμή υπηρεσία, δεν περιλαμβάνεται και δεν απαιτείται. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS."
+
+[ro-ro]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant este o platformă de automatizare a locuinței cu sursă deschisă, axată pe confidențialitate, pentru NAS-ul dvs. TerraMaster: tablou de bord, scene și integrări încorporate în interfața web. Împachetat din imaginea Docker oficială Gladys (Apache License 2.0). Niciun cont nu este pre-creat și nu există o parolă implicită: finalizați rapid expertul de înregistrare, înainte ca alții să poată ajunge la port. Fără rețea gazdă nu există numele gladysassistant.local, iar descoperirea mDNS/UPnP poate să nu găsească dispozitivele (introduceți adresele manual unde este acceptat). Fără socketul Docker, integrările gestionate de Docker (broker MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, containere externe de integrare) și auto-actualizarea în aplicație sunt indisponibile. Fără acces la hardware USB/Bluetooth (dongle-uri seriale, asociere/senzori BLE) și fără repornire/oprire a gazdei. Gladys Plus este un serviciu plătit separat și opțional, neinclus și nerecerut. Datele sunt stocate în folderul de date TOS; faceți backup împreună cu restul datelor NAS."
+
+[th-th]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant เป็นแพลตฟอร์มระบบอัตโนมัติในบ้านแบบโอเพนซอร์สที่เน้นความเป็นส่วนตัว สำหรับ NAS TerraMaster ของคุณ: แดชบอร์ด ฉาก และการเชื่อมต่อในตัวในเว็บอินเทอร์เฟซ บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Gladys (Apache License 2.0) ไม่มีบัญชีที่สร้างไว้ล่วงหน้าและไม่มีรหัสผ่านเริ่มต้น: ดำเนินการตัวช่วยสมัครให้เสร็จโดยเร็ว ก่อนที่ผู้อื่นจะเข้าถึงพอร์ตได้ หากไม่มีเครือข่ายโฮสต์จะไม่มีชื่อ gladysassistant.local และการค้นหา mDNS/UPnP อาจไม่พบอุปกรณ์ (ป้อนที่อยู่ด้วยตนเองในกรณีที่รองรับ) หากไม่มีซ็อกเก็ต Docker การเชื่อมต่อที่ Docker จัดการ (โบรกเกอร์ MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, คอนเทนเนอร์การเชื่อมต่อภายนอก) และการอัปเกรดตัวเองในแอปจะใช้ไม่ได้ ไม่มีการเข้าถึงฮาร์ดแวร์ USB/Bluetooth (ดองเกิลอนุกรม การจับคู่/เซ็นเซอร์ BLE) และไม่มีการรีสตาร์ท/ปิดโฮสต์ Gladys Plus เป็นบริการแบบชำระเงินแยกต่างหากที่เป็นทางเลือก ไม่รวมอยู่ในแพ็กเกจและไม่จำเป็น ข้อมูลจะถูกเก็บในโฟลเดอร์ข้อมูล TOS สำรองข้อมูลพร้อมกับข้อมูล NAS ที่เหลือ"
+
+[vi-vn]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant là nền tảng tự động hóa nhà ở mã nguồn mở tập trung vào quyền riêng tư cho NAS TerraMaster của bạn: bảng điều khiển, cảnh và tích hợp sẵn trong giao diện web. Đóng gói từ hình ảnh Docker chính thức của Gladys (Apache License 2.0). Không có tài khoản nào được tạo sẵn và không có mật khẩu mặc định: hãy hoàn tất nhanh trình hướng dẫn đăng ký, trước khi người khác có thể truy cập cổng. Không có mạng máy chủ thì không có tên gladysassistant.local và khám phá mDNS/UPnP có thể không tìm thấy thiết bị (nhập địa chỉ thủ công khi được hỗ trợ). Không có socket Docker, các tích hợp do Docker quản lý (broker MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, container tích hợp bên ngoài) và tự nâng cấp trong ứng dụng không khả dụng. Không truy cập phần cứng USB/Bluetooth (dongle nối tiếp, ghép nối/cảm biến BLE) và không khởi động lại/tắt máy chủ. Gladys Plus là dịch vụ trả phí riêng tùy chọn, không bao gồm và không bắt buộc. Dữ liệu được lưu trong thư mục dữ liệu TOS; hãy sao lưu cùng với phần dữ liệu NAS còn lại."
+
+[id-id]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant adalah platform otomasi rumah sumber terbuka yang berfokus pada privasi untuk NAS TerraMaster Anda: dasbor, adegan, dan integrasi bawaan di antarmuka web. Dikemas dari image Docker resmi Gladys (Apache License 2.0). Tidak ada akun yang dibuat sebelumnya dan tidak ada kata sandi default: selesaikan wizard pendaftaran dengan cepat, sebelum orang lain dapat menjangkau port. Tanpa jaringan host tidak ada nama gladysassistant.local dan penemuan mDNS/UPnP mungkin tidak menemukan perangkat (masukkan alamat secara manual jika didukung). Tanpa soket Docker, integrasi yang dikelola Docker (broker MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, kontainer integrasi eksternal) dan peningkatan mandiri dalam aplikasi tidak tersedia. Tidak ada akses perangkat keras USB/Bluetooth (dongle serial, pemasangan/sensor BLE) dan tidak ada restart/matikan host. Gladys Plus adalah layanan berbayar terpisah yang opsional, tidak termasuk dan tidak diperlukan. Data disimpan di folder data TOS; cadangkan bersama data NAS lainnya."
+
+[ar-sa]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant هي منصة أتمتة منزلية مفتوحة المصدر تركز على الخصوصية لجهاز TerraMaster NAS الخاص بك: لوحة معلومات ومشاهد وتكاملات مدمجة في واجهة الويب. مُجمّعة من صورة Docker الرسمية لـ Gladys (Apache License 2.0). لا يوجد حساب مُنشأ مسبقًا ولا توجد كلمة مرور افتراضية: أكمل معالج التسجيل بسرعة، قبل أن يتمكن الآخرون من الوصول إلى المنفذ. بدون شبكة المضيف لا يوجد اسم gladysassistant.local وقد لا يجد اكتشاف mDNS/UPnP الأجهزة (أدخل العناوين يدويًا حيثما كان مدعومًا). بدون مقبس Docker، تكون التكاملات التي يديرها Docker (وسيط MQTT وZigbee2MQTT وNode-RED وZ-Wave JS UI وحاويات التكامل الخارجية) والترقية الذاتية داخل التطبيق غير متاحة. لا يوجد وصول إلى أجهزة USB/Bluetooth (محولات تسلسلية، إقران/مستشعرات BLE) ولا إعادة تشغيل/إيقاف للمضيف. Gladys Plus هي خدمة مدفوعة منفصلة اختيارية، غير مشمولة وغير مطلوبة. تُحفظ البيانات في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS."
+
+[he-il]
+name = "Gladys Assistant"
+auth = "__PUBLISHER__"
+descript = "Gladys Assistant היא פלטפורמת אוטומציה ביתית בקוד פתוח המתמקדת בפרטיות עבור ה-NAS של TerraMaster: לוח מחוונים, סצנות ואינטגרציות מובנות בממשק האינטרנט. נארז מתמונת ה-Docker הרשמית של Gladys (Apache License 2.0). לא נוצר חשבון מראש ואין סיסמת ברירת מחדל: השלימו במהירות את אשף ההרשמה, לפני שאחרים יוכלו להגיע לפורט. ללא רשת מארח אין שם gladysassistant.local וגילוי mDNS/UPnP עלול לא למצוא מכשירים (הזינו כתובות ידנית כאשר נתמך). ללא שקע Docker, אינטגרציות המנוהלות על ידי Docker (מתווך MQTT, Zigbee2MQTT, Node-RED, Z-Wave JS UI, מכולות אינטגרציה חיצוניות) ושדרוג עצמי באפליקציה אינם זמינים. אין גישה לחומרת USB/Bluetooth (דונגלים טוריים, צימוד/חיישני BLE) ואין אתחול/כיבוי של המארח. Gladys Plus הוא שירות בתשלום נפרד ואופציונלי, אינו כלול ואינו נדרש. הנתונים נשמרים בתיקיית הנתונים של TOS; גבו אותה יחד עם שאר נתוני ה-NAS."

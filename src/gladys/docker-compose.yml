@@ -1,0 +1,63 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Gladys Assistant image, latest stable release
+    # 5.3.7.
+    image: gladysassistant/gladys:v5.3.7
+    container_name: __APP_ID__
+    hostname: gladys
+    restart: unless-stopped
+    volumes:
+      # Single data folder: the SQLite database (via
+      # SQLITE_FILE_PATH below), the DuckDB sibling file and
+      # the backups folder all live under
+      # /var/lib/gladysassistant. Back the whole TOS data
+      # folder up with the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/gladysassistant
+    # Web interface only (port 80 inside the container).
+    # This package deliberately does not use host networking,
+    # privileged mode, the Docker socket or /dev mounts, so
+    # the gladysassistant.local mDNS name, mDNS/UPnP device
+    # discovery, Docker-managed integrations (MQTT broker,
+    # Zigbee2MQTT, Node-RED, Z-Wave JS UI, external
+    # integration containers), in-app self-upgrade,
+    # USB/Bluetooth hardware access and host reboot/shutdown
+    # are unavailable. The core server, web UI, scenes and
+    # in-process integrations do not need them. The .lang
+    # discloses this in all 26 languages.
+    ports:
+      - "18123:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - NODE_ENV=production
+      - SERVER_PORT=80
+      - SQLITE_FILE_PATH=/var/lib/gladysassistant/gladys-production.db
+    # No user: field — the image declares no User and runs
+    # as root by design (it binds port 80 and owns its data
+    # folder). No command: override — the image's own
+    # Entrypoint (docker-entrypoint.sh) plus stock Cmd
+    # (node index.js) boot the server as-is.
+    # No credentials are packaged and no account is
+    # pre-created: on first start the signup wizard asks
+    # the user to create the administrator account. Until
+    # that is done, anyone who can reach the port could
+    # create it first, so the .lang tells the user to
+    # complete the wizard promptly on the local network.
+    # Gladys Plus is an optional separate paid service; it
+    # is not included and not required.
+    healthcheck:
+      # The image ships no HEALTHCHECK and no curl/wget;
+      # probe the unauthenticated ping endpoint with node
+      # fetch (the actual-budget pattern). First start runs
+      # database migrations, so the start period is 120s.
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:80/api/v1/ping').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+x-app-meta:
+  web:
+    port: 18123
+    protocol: http
