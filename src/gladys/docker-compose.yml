@@ -6,14 +6,16 @@ services:
     # 5.3.7.
     image: gladysassistant/gladys:v5.3.7
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     hostname: gladys
     restart: unless-stopped
+    # Single data folder: the SQLite database (via
+    # SQLITE_FILE_PATH below), the DuckDB sibling file and
+    # the backups folder all live under
+    # /var/lib/gladysassistant. Back the whole TOS data
+    # folder up with the rest of the NAS data.
     volumes:
-      # Single data folder: the SQLite database (via
-      # SQLITE_FILE_PATH below), the DuckDB sibling file and
-      # the backups folder all live under
-      # /var/lib/gladysassistant. Back the whole TOS data
-      # folder up with the rest of the NAS data.
       - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/gladysassistant
     # Web interface only (port 80 inside the container).
     # This package deliberately does not use host networking,
@@ -33,7 +35,7 @@ services:
       - NODE_ENV=production
       - SERVER_PORT=80
       - SQLITE_FILE_PATH=/var/lib/gladysassistant/gladys-production.db
-    # No user: field — the image declares no User and runs
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image declares no User and runs
     # as root by design (it binds port 80 and owns its data
     # folder). No command: override — the image's own
     # Entrypoint (docker-entrypoint.sh) plus stock Cmd
